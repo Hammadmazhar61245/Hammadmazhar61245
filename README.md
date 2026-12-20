@@ -1,6 +1,6 @@
 <!-- Soft Lavender Waving Header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:cba6f7,50:b4befe,100:f5c2e7&height=210&section=header&text=Muhammad%20Hammad&fontSize=46&fontColor=1e1e2e&animation=fadeIn&fontAlignY=38&desc=CS%20Graduate%20%E2%80%A2%20Full-Stack%20%26%20Mobile%20Developer&descAlignY=60&descSize=16&descColor=313244" width="100%" alt="Muhammad Hammad header wave" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:cba6f7,50:b4befe,100:f5c2e7&height=210&section=header&text=Muhammad%20Hammad&fontSize=46&fontColor=1e1e2e&animation=fadeIn&fontAlignY=38&desc=CS%20Graduate%20%E2%80%A2%20Full-Stack%20and%20Mobile%20Developer&descAlignY=60&descSize=16" width="100%" alt="Muhammad Hammad header wave" />
 </div>
 
 <!-- Typing Subtitle -->
@@ -14,18 +14,10 @@
 
 <!-- Links & Views -->
 <div align="center">
-  <a href="https://hammadmazhar61245.github.io/">
-    <img src="https://img.shields.io/badge/Portfolio-cba6f7?style=for-the-badge&logo=googlechrome&logoColor=1e1e2e" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/muhammad-hammad-b11511423">
-    <img src="https://img.shields.io/badge/LinkedIn-b4befe?style=for-the-badge&logo=linkedin&logoColor=1e1e2e" alt="LinkedIn" />
-  </a>
-  <a href="mailto:hammadmazhar512@gmail.com">
-    <img src="https://img.shields.io/badge/Email-f5c2e7?style=for-the-badge&logo=gmail&logoColor=1e1e2e" alt="Email" />
-  </a>
-  <a href="https://github.com/Hammadmazhar61245">
-    <img src="https://img.shields.io/badge/GitHub-313244?style=for-the-badge&logo=github&logoColor=cdd6f4" alt="GitHub" />
-  </a>
+  <a href="https://hammadmazhar61245.github.io/"><img src="https://img.shields.io/badge/Portfolio-cba6f7?style=for-the-badge&logo=googlechrome&logoColor=1e1e2e" alt="Portfolio" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/muhammad-hammad-b11511423"><img src="https://img.shields.io/badge/LinkedIn-b4befe?style=for-the-badge&logo=linkedin&logoColor=1e1e2e" alt="LinkedIn" /></a>&nbsp;
+  <a href="mailto:hammadmazhar512@gmail.com"><img src="https://img.shields.io/badge/Email-f5c2e7?style=for-the-badge&logo=gmail&logoColor=1e1e2e" alt="Email" /></a>&nbsp;
+  <a href="https://github.com/Hammadmazhar61245"><img src="https://img.shields.io/badge/GitHub-313244?style=for-the-badge&logo=github&logoColor=cdd6f4" alt="GitHub" /></a>
   <br/>
   <img src="https://komarev.com/ghpvc/?username=Hammadmazhar61245&label=views&color=cba6f7&labelColor=313244&style=flat-square" alt="Profile views" />
 </div>
