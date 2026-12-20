@@ -84,7 +84,7 @@ currently_shipping:
 ### `⋆˙⟡` stats & activity
 
 <div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=Hammadmazhar61245&show_icons=true&bg_color=1e1e2e&title_color=cba6f7&icon_color=f5c2e7&text_color=cdd6f4&border_color=45475a&hide_border=false&border_radius=12" alt="GitHub Stats" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=Hammadmazhar61245&show_icons=true&hide_rank=true&bg_color=1e1e2e&title_color=cba6f7&icon_color=f5c2e7&text_color=cdd6f4&border_color=45475a&hide_border=false&border_radius=12" alt="GitHub Stats" />
   <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hammadmazhar61245&layout=compact&bg_color=1e1e2e&title_color=cba6f7&text_color=cdd6f4&border_color=45475a&hide_border=false&border_radius=12" alt="Top Languages" />
 </div>
 
