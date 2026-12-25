@@ -1,0 +1,109 @@
+<svg width="1200" height="270" viewBox="0 0 1200 270" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Solo Leveling Holographic Player Status Window">
+  <defs>
+    <linearGradient id="statBg" x1="0" y1="0" x2="1200" y2="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#060C1C"/>
+      <stop offset="55%" stop-color="#09132B"/>
+      <stop offset="100%" stop-color="#100A24"/>
+    </linearGradient>
+
+    <linearGradient id="statBorder" x1="0" y1="0" x2="1200" y2="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+
+    <linearGradient id="barCyan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#00E5FF"/>
+    </linearGradient>
+
+    <linearGradient id="barViolet" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6D28D9"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
+
+    <filter id="glow" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <style>
+      .sans { font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <!-- 3D Depth Backplate Offset -->
+  <polygon points="34,26 1184,26 1196,38 1196,254 1184,266 34,266 22,254 22,38" fill="#03050C" stroke="#7C3AED" stroke-opacity="0.38" stroke-width="1"/>
+  <!-- Mid Offset Plate -->
+  <polygon points="26,18 1176,18 1188,30 1188,246 1176,258 26,258 14,246 14,30" fill="#08142C" stroke="#00E5FF" stroke-opacity="0.32" stroke-width="1"/>
+  <!-- Main Front 3D Hologram Window -->
+  <polygon points="18,10 1168,10 1180,22 1180,238 1168,250 18,250 6,238 6,22" fill="url(#statBg)" stroke="url(#statBorder)" stroke-width="1.5"/>
+
+  <!-- Glowing Corner Brackets -->
+  <g stroke="#00E5FF" stroke-width="2.2" filter="url(#glow)">
+    <polyline points="6,44 6,22 18,10 52,10"/>
+    <polyline points="1134,10 1168,10 1180,22 1180,44"/>
+    <polyline points="6,216 6,238 18,250 52,250"/>
+    <polyline points="1134,250 1168,250 1180,238 1180,216"/>
+  </g>
+
+  <!-- Header -->
+  <text x="38" y="45" fill="#00E5FF" font-size="15" font-weight="800" letter-spacing="4" class="mono" filter="url(#glow)">[ STATUS WINDOW ]</text>
+  <text x="1148" y="45" text-anchor="end" fill="#C084FC" font-size="12.5" font-weight="700" letter-spacing="2" class="mono">CLASS: SHADOW ARCHITECT</text>
+  <line x1="38" y1="60" x2="1148" y2="60" stroke="#38BDF8" stroke-opacity="0.25" stroke-width="1"/>
+
+  <!-- Left Column: Player Identity Specs -->
+  <g class="mono">
+    <text x="38" y="96" fill="#64748B" font-size="12" letter-spacing="1.5">PLAYER</text>
+    <text x="148" y="96" fill="#F8FAFC" font-size="13.5" font-weight="700">Muhammad Hammad</text>
+
+    <text x="38" y="130" fill="#64748B" font-size="12" letter-spacing="1.5">TITLE</text>
+    <text x="148" y="130" fill="#00E5FF" font-size="13.5" font-weight="700">Full-Stack &amp; AI Systems Builder</text>
+
+    <text x="38" y="164" fill="#64748B" font-size="12" letter-spacing="1.5">GUILD</text>
+    <text x="148" y="164" fill="#E2E8F0" font-size="13.5" font-weight="600">BSCS — Air University, Multan</text>
+
+    <text x="38" y="198" fill="#64748B" font-size="12" letter-spacing="1.5">ARSENAL</text>
+    <text x="148" y="198" fill="#C084FC" font-size="13" font-weight="600">TS · Python · Dart · Kotlin · C++ · SQL</text>
+
+    <text x="38" y="228" fill="#475569" font-size="11" letter-spacing="1.2">PASSIVE SKILL: Ships full-stack, mobile, ML &amp; 3D apps end-to-end</text>
+  </g>
+
+  <!-- Vertical Separator -->
+  <line x1="560" y1="76" x2="560" y2="230" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1"/>
+
+  <!-- Right Column: 3D Beveled Attribute Bars -->
+  <g class="mono">
+    <!-- Row 1: FULL-STACK WEB -->
+    <text x="596" y="94" fill="#CBD5E1" font-size="12" font-weight="700" letter-spacing="1.4">FULL-STACK ERP</text>
+    <text x="1148" y="94" text-anchor="end" fill="#00E5FF" font-size="12" font-weight="700">95 / 100</text>
+    <rect x="596" y="102" width="552" height="10" rx="3" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+    <rect x="597" y="103" width="524" height="8" rx="2.5" fill="url(#barCyan)"/>
+    <rect x="597" y="103" width="524" height="2.5" rx="1" fill="#FFFFFF" fill-opacity="0.32"/>
+
+    <!-- Row 2: AI / ML & AGENTS -->
+    <text x="596" y="136" fill="#CBD5E1" font-size="12" font-weight="700" letter-spacing="1.4">AI AGENTS &amp; ML</text>
+    <text x="1148" y="136" text-anchor="end" fill="#C084FC" font-size="12" font-weight="700">92 / 100</text>
+    <rect x="596" y="144" width="552" height="10" rx="3" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+    <rect x="597" y="145" width="508" height="8" rx="2.5" fill="url(#barViolet)"/>
+    <rect x="597" y="145" width="508" height="2.5" rx="1" fill="#FFFFFF" fill-opacity="0.32"/>
+
+    <!-- Row 3: MOBILE (FLUTTER / KOTLIN) -->
+    <text x="596" y="178" fill="#CBD5E1" font-size="12" font-weight="700" letter-spacing="1.4">MOBILE (FLUTTER / KOTLIN)</text>
+    <text x="1148" y="178" text-anchor="end" fill="#00E5FF" font-size="12" font-weight="700">90 / 100</text>
+    <rect x="596" y="186" width="552" height="10" rx="3" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+    <rect x="597" y="187" width="496" height="8" rx="2.5" fill="url(#barCyan)"/>
+    <rect x="597" y="187" width="496" height="2.5" rx="1" fill="#FFFFFF" fill-opacity="0.32"/>
+
+    <!-- Row 4: 3D WEBGL & SYSTEMS -->
+    <text x="596" y="220" fill="#CBD5E1" font-size="12" font-weight="700" letter-spacing="1.4">3D WEBGL &amp; C++ SYSTEMS</text>
+    <text x="1148" y="220" text-anchor="end" fill="#C084FC" font-size="12" font-weight="700">88 / 100</text>
+    <rect x="596" y="228" width="552" height="10" rx="3" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+    <rect x="597" y="229" width="485" height="8" rx="2.5" fill="url(#barViolet)"/>
+    <rect x="597" y="229" width="485" height="2.5" rx="1" fill="#FFFFFF" fill-opacity="0.32"/>
+  </g>
+</svg>
