@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="118" viewBox="0 0 1200 118" fill="none">
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#141417"/>
+      <stop offset="100%" stop-color="#0d0d10"/>
+    </linearGradient>
+    <linearGradient id="activeTop" x1="0" y1="0" x2="285" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#60a5fa" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Bento 1 (Active) -->
+  <rect x="0.5" y="0.5" width="288" height="117" rx="12" fill="url(#card)" stroke="#27272a" stroke-width="1"/>
+  <rect x="24" y="0.5" width="240" height="1" fill="url(#activeTop)"/>
+  <text x="22" y="34" fill="#60a5fa" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2">CURRENTLY BUILDING</text>
+  <text x="22" y="64" fill="#fafafa" font-family="'Segoe UI', 'Inter', sans-serif" font-size="18" font-weight="600" letter-spacing="-0.3">Veloce Shell</text>
+  <text x="22" y="90" fill="#a1a1aa" font-family="'Segoe UI', 'Inter', sans-serif" font-size="12.5">Native Rust glass shell for Win11</text>
+
+  <!-- Bento 2 -->
+  <rect x="304.5" y="0.5" width="288" height="117" rx="12" fill="url(#card)" stroke="#27272a" stroke-width="1"/>
+  <text x="326" y="34" fill="#71717a" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2">SYSTEMS &amp; NATIVE</text>
+  <text x="326" y="64" fill="#fafafa" font-family="'Segoe UI', 'Inter', sans-serif" font-size="18" font-weight="600" letter-spacing="-0.3">Desktop &amp; OS Craft</text>
+  <text x="326" y="90" fill="#a1a1aa" font-family="'Segoe UI', 'Inter', sans-serif" font-size="12.5">Rust, Win32, C++, Linux &amp; Electron</text>
+
+  <!-- Bento 3 -->
+  <rect x="608.5" y="0.5" width="288" height="117" rx="12" fill="url(#card)" stroke="#27272a" stroke-width="1"/>
+  <text x="630" y="34" fill="#71717a" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2">APPLIED AI &amp; ML</text>
+  <text x="630" y="64" fill="#fafafa" font-family="'Segoe UI', 'Inter', sans-serif" font-size="18" font-weight="600" letter-spacing="-0.3">Agents &amp; Quant ML</text>
+  <text x="630" y="90" fill="#a1a1aa" font-family="'Segoe UI', 'Inter', sans-serif" font-size="12.5">Gemini tools, LightGBM &amp; Fuzzy GA</text>
+
+  <!-- Bento 4 -->
+  <rect x="912.5" y="0.5" width="287" height="117" rx="12" fill="url(#card)" stroke="#27272a" stroke-width="1"/>
+  <text x="934" y="34" fill="#71717a" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2">FULL-STACK &amp; 3D</text>
+  <text x="934" y="64" fill="#fafafa" font-family="'Segoe UI', 'Inter', sans-serif" font-size="18" font-weight="600" letter-spacing="-0.3">Web, Mobile &amp; GL</text>
+  <text x="934" y="90" fill="#a1a1aa" font-family="'Segoe UI', 'Inter', sans-serif" font-size="12.5">React 19, Flutter, Kotlin &amp; Three.js</text>
+</svg>
